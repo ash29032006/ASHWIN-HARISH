@@ -1,16 +1,49 @@
-# React + Vite
+# Ashwin Harish — Premium AI Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the source code for my interactive developer portfolio. This application operates as a visually striking, premium deep-tech showcase featuring dynamic 3D elements, tailored specifically to highlight AI engineering, generic algorithms, and Machine Learning competencies.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Sentient 3D AI Assistant**: A fully integrated, rigged 3D avatar (via Avaturn) powered by **Three.js** & **React Three Fiber**.
+  * **Dynamic Positional Tracking**: High-performance mathematical bone interpolation (bypassing strict animation loops) for natural, fluid head tracking.
+  * **Independent Eye Fixation**: Precise sub-bone cursor physics computations make the character feel "alive", letting its eyes follow you rapidly ahead of the raw head rotation.
+* **Premium UX/UI Architecture**:
+  * Pure Tailwind structural CSS utilizing deep contrast black/surface aesthetics paired closely with an electric `#00e5ff` cyan mapping.
+  * High-fidelity **Framer Motion** viewport scroll-triggers, buttery-smooth transition scaling, and bespoke SVG elements.
+* **Robust Project Showcases**: Directly linking to advanced personal and enterprise models directly handled on GitHub (KisionVision, Churn Prediction Systems, and Custom RAG LLM architectures).
+* **Accessible & Professional Hookups**: Optimized seamless mobile stacking, immediately active direct CV/Resume PDF downloads, and integrated mail client hooks avoiding intrusive UI flows.
 
-## React Compiler
+## 🛠️ Anatomy & Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Front-end / Frameworks**: `React` (v18), `Vite`
+* **Styling / Layout Engine**: `Tailwind CSS`
+* **Motion Graphics**: `Framer Motion`
+* **Web GL / 3D Canvas**: `Three.js`, `@react-three/fiber`, `@react-three/drei`
 
-## Expanding the ESLint configuration
+## 💻 Running Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To execute the application locally in a development environment:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/ash29032006/ASHWIN-HARISH.git
+   cd ASHWIN-HARISH
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Spin up the local server:**
+   ```bash
+   npm run dev
+   ```
+
+## 📬 Active Channels
+
+* **Mail**: ashwinharish03@gmail.com
+* **GitHub**: [@ash29032006](https://github.com/ash29032006)
+* **LinkedIn**: [Ashwin Harish](https://www.linkedin.com/in/ashwin-harish-a628a72b2/)
+
+---
+
+*Engineered for Intelligence. © 2026 Ashwin Harish.*
