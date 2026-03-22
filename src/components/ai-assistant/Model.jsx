@@ -35,10 +35,19 @@ export default function Model({ url }) {
   // Blink state
   const blinkState = useRef({ nextBlink: 2, isBlinking: false, blinkTimer: 0 });
 
+  // Life Signal Sequence
+  const lookSequence = useRef(0);
+  useEffect(() => {
+    setTimeout(() => { lookSequence.current = 1; }, 400); // look right
+    setTimeout(() => { lookSequence.current = 2; }, 700); // look left
+    setTimeout(() => { lookSequence.current = 3; }, 1000); // neutral
+    setTimeout(() => { lookSequence.current = 4; }, 1200); // done, hand over to mouse
+  }, []);
+
   // The GLB is inherently twisted 45 degrees — correct it
   const baseRotationY = Math.PI / 4; 
-  // Chest-up framing: raise the model so only chest and above is visible
-  const baseY = -3.1;
+  // Chest-up framing: anchoring the upper torso as requested
+  const baseY = -3.2;
 
   // Play the first animation (idle) if available
   useEffect(() => {
@@ -80,15 +89,6 @@ export default function Model({ url }) {
     });
   }, [scene]);
 
-  // Life Signal Sequence
-  const lookSequence = useRef(0);
-  useEffect(() => {
-    setTimeout(() => { lookSequence.current = 1; }, 400); // look right
-    setTimeout(() => { lookSequence.current = 2; }, 700); // look left
-    setTimeout(() => { lookSequence.current = 3; }, 1000); // neutral
-    setTimeout(() => { lookSequence.current = 4; }, 1200); // done, hand over to mouse
-  }, []);
-
   // 2. Cursor Tracking
   useEffect(() => {
     const handleMouseMove = (e) => {
@@ -106,7 +106,7 @@ export default function Model({ url }) {
 
     const elapsed = frameState.clock.elapsedTime;
 
-    // ─── 1. Subtle Breathing & Scale ───
+    // ─── 1. Subtle Breathing ───
     const breathingOffset = Math.sin(elapsed * 1.5) * 0.008;
     const breathScale = 1.0 + Math.sin(elapsed * 1.5) * 0.002;
     
@@ -117,24 +117,25 @@ export default function Model({ url }) {
     );
     group.current.scale.setScalar(THREE.MathUtils.lerp(
       group.current.scale.x,
-      2.16 * breathScale, // Increased scale ~20%
+      2.16 * breathScale, // 20% scale increase
       0.04
     ));
 
     // ─── 3. Head & Neck & Eye Cursor Tracking ───
     if (headRef.current) {
-      let headTargetY = mouse.current.x * 0.4; // Slightly increased responsiveness
+      // Professional, subtle tracking multipliers
+      let headTargetY = mouse.current.x * 0.4; 
       let headTargetX = mouse.current.y * 0.25;
       
-      let eyeTargetY = mouse.current.x * 0.8; // Eyes clearly track further
+      let eyeTargetY = mouse.current.x * 0.8; 
       let eyeTargetX = mouse.current.y * 0.5;
 
-      // Handle Initial Life Sequence Overrides
+      // Initial "Life Signal" Sequence Overrides
       if (lookSequence.current === 1) { headTargetY = 0.5; eyeTargetY = 0.8; headTargetX = 0; }
       else if (lookSequence.current === 2) { headTargetY = -0.5; eyeTargetY = -0.8; headTargetX = 0; }
       else if (lookSequence.current === 3) { headTargetY = 0; eyeTargetY = 0; headTargetX = 0; }
 
-      // Idle Micro Motion (sine wave) overlays the target
+      // Idle Micro Motion (sinusoidal)
       const idleMotionY = Math.sin(elapsed * 0.8) * 0.06;
       const idleMotionX = Math.cos(elapsed * 0.5) * 0.03;
 
@@ -144,7 +145,7 @@ export default function Model({ url }) {
       eyeTargetX += idleMotionX;
 
       // Track relative to offset to prevent fighting `useAnimations`
-      tracked.current.head.y += (headTargetY - tracked.current.head.y) * 0.1; // Faster interpolation
+      tracked.current.head.y += (headTargetY - tracked.current.head.y) * 0.1;
       tracked.current.head.x += (headTargetX - tracked.current.head.x) * 0.1;
 
       // Apply Base + Offset
@@ -153,6 +154,7 @@ export default function Model({ url }) {
 
       // NECK
       if (neckRef.current) {
+        // Neck takes a portion of the rotation so the body curves naturally
         const neckTargetY = headTargetY * 0.4;
         const neckTargetX = headTargetX * 0.4;
         
@@ -163,9 +165,8 @@ export default function Model({ url }) {
         neckRef.current.rotation.x = initRots.current.neck.x + tracked.current.neck.x;
       }
 
-      // EYES - Needs to follow cursor accurately and FAST
+      // EYES - Fast tracking for anticipation
       if (leftEyeRef.current && rightEyeRef.current) {
-        // Fast tracking 0.25 vs 0.1
         tracked.current.eyes.y += (eyeTargetY - tracked.current.eyes.y) * 0.25;
         tracked.current.eyes.x += (eyeTargetX - tracked.current.eyes.x) * 0.25;
 
@@ -179,8 +180,7 @@ export default function Model({ url }) {
   });
 
   return (
-    // Shifted position X left slightly to balance the increased scale
-    <group ref={group} dispose={null} scale={2.16} position={[-0.4, baseY, 0]}>
+    <group ref={group} dispose={null} scale={2.16} position={[-0.15, baseY, 0]}>
       {/* Visual Cyan Rim Light for immediate grounding */}
       <pointLight color="#00e5ff" intensity={4} distance={5} position={[-2, 2, -2]} />
       <pointLight color="#00e5ff" intensity={2} distance={3} position={[2, -1, 1]} />
