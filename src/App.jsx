@@ -353,7 +353,7 @@ function App() {
                 <div className="w-full md:w-[45%] pl-8 md:pl-10 p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
                   <span className="text-xs font-bold text-secondary tracking-widest uppercase block mb-2 group-hover:text-primary transition-colors">Present</span>
                   <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">AIESEC</h3>
-                  <p className="text-primary font-semibold text-sm mb-4 bg-primary/10 inline-block px-3 py-1 rounded-full mt-2">Partnership &amp; Growth Operations</p>
+                  <p className="text-primary font-semibold text-sm mb-4 bg-primary/10 inline-block px-3 py-1 rounded-full mt-2">Junior Business Manager</p>
                   <p className="text-on-surface-variant text-sm leading-relaxed mt-4">Managed stakeholder relationships and partnership pipelines, supporting sponsorship acquisition efforts. Conducted outreach and negotiations with external partners to enable event collaborations.</p>
                 </div>
               </motion.div>
