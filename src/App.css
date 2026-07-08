@@ -182,3 +182,23 @@
     border-right-color: var(--border);
   }
 }
+
+/* Styled horizontal scrollbar for projects carousel */
+.projects-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.projects-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+.projects-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0, 209, 255, 0.4);
+  border-radius: 3px;
+}
+.projects-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 209, 255, 0.7);
+}
+.projects-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 209, 255, 0.4) rgba(255, 255, 255, 0.05);
+}
