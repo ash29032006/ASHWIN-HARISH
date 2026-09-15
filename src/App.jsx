@@ -124,7 +124,7 @@ function App() {
                 <span className="text-primary text-glow drop-shadow-[0_0_25px_rgba(0,209,255,0.8)] transition-all duration-500 hover:drop-shadow-[0_0_40px_rgba(0,209,255,1)]">BUILDING THE FUTURE OF COGNITION.</span>
               </motion.h1>
               <motion.p variants={fadeUp} className="text-lg md:text-xl text-on-surface-variant font-medium mb-12 max-w-xl leading-relaxed">
-                AI Engineer &amp; ML Developer Specializing in RAG, LLMs, and Predictive Modeling.
+                AI/ML Engineer with production experience in RAG, LLMs, Computer Vision &amp; full-stack AI systems. IBM Certified RAG/LLM Architect &amp; 4× Hackathon Winner.
               </motion.p>
               <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-start gap-6">
                 <a href="#projects" className="inline-flex items-center justify-center w-full sm:w-auto px-10 py-4 bg-primary text-on-primary font-extrabold uppercase tracking-widest text-sm transition-all duration-300 ease-out shadow-[0_0_15px_rgba(0,209,255,0.2)] hover:scale-105 hover:shadow-[0_0_30px_rgba(0,209,255,0.6)] active:scale-95">
@@ -179,11 +179,12 @@ function App() {
                     <img className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 opacity-60 group-hover:opacity-100" src="/vertex.png" alt="VERTEX OSINT Intelligence" />
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-primary transition-colors duration-300">VERTEX — KAVACH</h3>
-                  <p className="text-on-surface-variant text-sm mb-6 flex-grow">SOCMINT/OSINT suspect-profiling engine producing court-ready evidence. 20-signal correlation engine, BSA-63 compliant evidence sealing, RFC-3161 timestamping, and RAG-powered case assistant. Built for CID Karnataka.</p>
+                  <p className="text-on-surface-variant text-sm mb-6 flex-grow">SOCMINT/OSINT suspect-profiling engine that turns a single identifier into a consolidated, legally defensible digital profile. Deterministic weighted scoring for identity correlation, auditable by design. LLMs scoped to entity extraction and explanation. Built on FastAPI with graph-based Next.js frontend, designed around BSA 2023 / BNSS 2023 evidentiary standards.</p>
                   <div className="flex flex-wrap gap-2 mb-8">
                     <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">OSINT</span>
-                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">RAG</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">FastAPI</span>
                     <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">Next.js</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">sigma.js</span>
                   </div>
                   <a href="https://github.com/pestechnology/KAVACH" target="_blank" rel="noopener noreferrer" className="flex items-center text-primary font-bold text-xs tracking-widest uppercase cursor-pointer group/link">
                     Exploration <span className="material-symbols-outlined ml-2 transform group-hover/link:translate-x-3 transition-transform duration-300 ease-out">arrow_forward</span>
@@ -199,11 +200,12 @@ function App() {
                     <img className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110 opacity-60 group-hover:opacity-100" src="/autophysml.png" alt="AutoPhysML RAG Pipeline" />
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-secondary transition-colors duration-300">AutoPhysML</h3>
-                  <p className="text-on-surface-variant text-sm mb-6 flex-grow">Physics-aware feature engineering pipeline mapping IoT sensor data to physical formulae. Built full RAG system with rich-context embeddings, LLM-driven gating & reranking. Achieved 97.5% retrieval accuracy (195/200).</p>
+                  <p className="text-on-surface-variant text-sm mb-6 flex-grow">Physics-aware feature engineering for industrial IoT. Built the context-generation module using LLM-driven prompt engineering to enrich extracted markdown with physics formulae as structured JSON. Full RAG subsystem — chunking, metadata extraction, rich-context embeddings, PostgreSQL + pgvector, semantic retrieval, LLM gating & reranking. 97.5% correct formula retrieval (195/200).</p>
                   <div className="flex flex-wrap gap-2 mb-8">
                     <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">RAG</span>
                     <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">pgvector</span>
                     <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">LLM</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">PostgreSQL</span>
                   </div>
                   <a href="https://github.com/ash29032006/physics-formula-rag" target="_blank" rel="noopener noreferrer" className="flex items-center text-secondary font-bold text-xs tracking-widest uppercase cursor-pointer group/link">
                     Exploration <span className="material-symbols-outlined ml-2 transform group-hover/link:translate-x-3 transition-transform duration-300 ease-out">arrow_forward</span>
@@ -211,7 +213,46 @@ function App() {
                 </div>
               </motion.div>
 
-              {/* Project 3 — Customer Churn */}
+              {/* Project 3 — RAKSHAK */}
+              <motion.div variants={fadeUp} whileHover={{ y: -15, scale: 1.02 }} transition={{ type: "spring", stiffness: 300, damping: 20 }} className="group relative glass-card p-1 overflow-hidden transition-shadow duration-500 hover:shadow-[0_20px_40px_rgba(0,209,255,0.15)] rounded-lg">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="relative bg-surface p-8 h-full flex flex-col rounded-lg">
+                  <div className="mb-4 flex items-center gap-2">
+                    <span className="px-3 py-1 text-[10px] font-black uppercase tracking-wider bg-yellow-500/20 text-yellow-400 border border-yellow-500/40 rounded-full flex items-center gap-1"><span className="material-symbols-outlined text-xs">emoji_events</span> 1st Place — Vichaar Ideathon 2026</span>
+                  </div>
+                  <div className="mb-8 overflow-hidden rounded-lg aspect-video bg-surface-container-high border border-white/5 group-hover:border-primary/30 transition-colors duration-500 flex items-center justify-center">
+                    <span className="material-symbols-outlined text-6xl text-primary/30 group-hover:text-primary/60 transition-colors duration-500">shield_with_heart</span>
+                  </div>
+                  <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-primary transition-colors duration-300">RAKSHAK</h3>
+                  <p className="text-on-surface-variant text-sm mb-6 flex-grow">AI women's safety application with silent distress detection — zero visible phone activity. Multi-modal detection engine combining voice keyword spotting, 21-keypoint gesture tracking, and 60 Hz accelerometer fusion. Automated GPS SMS alerts. Won 1st Place among 80+ teams.</p>
+                  <div className="flex flex-wrap gap-2 mb-8">
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">React Native</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">MediaPipe</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">FastAPI</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-primary border border-transparent group-hover:border-primary/30 transition-colors">MongoDB</span>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* Project 4 — KisanVision */}
+              <motion.div variants={fadeUp} whileHover={{ y: -15, scale: 1.02 }} transition={{ type: "spring", stiffness: 300, damping: 20 }} className="group relative glass-card p-1 overflow-hidden transition-shadow duration-500 hover:shadow-[0_20px_40px_rgba(0,209,255,0.15)] rounded-lg">
+                <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="relative bg-surface p-8 h-full flex flex-col rounded-lg">
+                  <div className="mb-8 overflow-hidden rounded-lg aspect-video bg-surface-container-high border border-white/5 group-hover:border-secondary/30 transition-colors duration-500 flex items-center justify-center">
+                    <span className="material-symbols-outlined text-6xl text-secondary/30 group-hover:text-secondary/60 transition-colors duration-500">eco</span>
+                  </div>
+                  <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-secondary transition-colors duration-300">KisanVision</h3>
+                  <p className="text-on-surface-variant text-sm mb-6 flex-grow">Crop disease diagnostic platform achieving 99.5% accuracy across 38 plant disease categories on a 54,000+ image dataset. Trained EfficientNet-B0 CNN with Grad-CAM interpretability for transparent AI-driven agricultural diagnostics.</p>
+                  <div className="flex flex-wrap gap-2 mb-8">
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">PyTorch</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">EfficientNet</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">FastAPI</span>
+                    <span className="px-3 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-transparent group-hover:border-secondary/30 transition-colors">Grad-CAM</span>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* Project 5 — Customer Churn */}
               <motion.div variants={fadeUp} whileHover={{ y: -15, scale: 1.02 }} transition={{ type: "spring", stiffness: 300, damping: 20 }} className="group relative glass-card p-1 overflow-hidden transition-shadow duration-500 hover:shadow-[0_20px_40px_rgba(0,209,255,0.15)] rounded-lg">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <div className="relative bg-surface p-8 h-full flex flex-col rounded-lg">
@@ -230,7 +271,7 @@ function App() {
                 </div>
               </motion.div>
 
-              {/* Project 4 — Dynamic Knowledge RAG */}
+              {/* Project 6 — Dynamic Knowledge RAG */}
               <motion.div variants={fadeUp} whileHover={{ y: -15, scale: 1.02 }} transition={{ type: "spring", stiffness: 300, damping: 20 }} className="group relative glass-card p-1 overflow-hidden transition-shadow duration-500 hover:shadow-[0_20px_40px_rgba(0,209,255,0.15)] rounded-lg">
                 <div className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <div className="relative bg-surface p-8 h-full flex flex-col rounded-lg">
@@ -248,7 +289,7 @@ function App() {
                 </div>
               </motion.div>
 
-              {/* Project 5 — AI Personal Clone */}
+              {/* Project 7 — AI Personal Clone */}
               <motion.div variants={fadeUp} whileHover={{ y: -15, scale: 1.02 }} transition={{ type: "spring", stiffness: 300, damping: 20 }} className="group relative glass-card p-1 overflow-hidden transition-shadow duration-500 hover:shadow-[0_20px_40px_rgba(0,209,255,0.15)] rounded-lg">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <div className="relative bg-surface p-8 h-full flex flex-col rounded-lg">
@@ -287,7 +328,7 @@ function App() {
                   <h3 className="text-xl font-bold uppercase tracking-widest group-hover:text-primary transition-colors duration-300">AI &amp; Machine Learning</h3>
                 </div>
                 <div className="space-y-6">
-                  {[ { label: "RAG & LLM Architectures", score: 95 }, { label: "Predictive Modeling", score: 90 }, { label: "Deep Learning (PyTorch)", score: 88 }, { label: "Prompt Engineering", score: 92 } ].map((item, idx) => (
+                  {[ { label: "RAG & LLM Architectures", score: 95 }, { label: "Context & Prompt Engineering", score: 92 }, { label: "Computer Vision & CNNs", score: 90 }, { label: "Deep Learning (PyTorch)", score: 88 } ].map((item, idx) => (
                     <motion.div key={idx} whileHover={{ scale: 1.02, x: 5 }} transition={{ type: "spring", stiffness: 400, damping: 20 }}>
                       <div className="flex justify-between text-xs font-bold uppercase tracking-widest mb-2">
                         <span>{item.label}</span>
@@ -312,7 +353,7 @@ function App() {
                     <h3 className="text-xl font-bold uppercase tracking-widest group-hover:text-secondary transition-colors duration-300">Development</h3>
                   </div>
                   <div className="flex flex-wrap gap-3">
-                    {["Python", "FastAPI", "Next.js", "React", "PostgreSQL", "MongoDB", "Docker", "GitHub Enterprise"].map(skill => (
+                    {["Python", "JavaScript", "C", "FastAPI", "Next.js", "React", "React Native", "MERN Stack", "PostgreSQL", "MongoDB", "Docker", "MCP", "n8n"].map(skill => (
                       <motion.div key={skill} whileHover={{ scale: 1.1, y: -3, boxShadow: "0 10px 15px -3px rgba(0, 209, 255, 0.1)" }} className="px-4 py-2 bg-surface-container border border-outline-variant/30 text-sm font-medium hover:border-secondary hover:text-white transition-all duration-300 cursor-pointer rounded">
                         {skill}
                       </motion.div>
@@ -326,13 +367,13 @@ function App() {
                     <h3 className="text-xl font-bold uppercase tracking-widest group-hover:text-primary transition-colors duration-300">Core Libraries</h3>
                   </div>
                   <div className="grid grid-cols-2 gap-2">
-                    {["LangChain", "FAISS", "pgvector", "XGBoost", "Scikit-Learn", "BeautifulSoup"].map(lib => (
+                    {["LangChain", "LangGraph", "FAISS", "pgvector", "XGBoost", "Scikit-Learn", "MediaPipe", "MLflow", "BeautifulSoup"].map(lib => (
                       <motion.div key={lib} whileHover={{ scale: 1.05 }} className="px-3 py-2 bg-surface-container border border-outline-variant/30 text-[11px] font-bold uppercase tracking-wider text-on-surface-variant hover:border-primary/50 hover:bg-primary/5 hover:text-white transition-all duration-300 cursor-pointer flex items-center gap-2 rounded">
                         <span className="w-1 h-1 bg-primary rounded-full animate-pulse"></span> {lib}
                       </motion.div>
                     ))}
                     <motion.div whileHover={{ scale: 1.05, filter: "brightness(1.2)" }} className="px-3 py-2 bg-primary/10 border border-primary/50 text-[11px] font-bold uppercase tracking-wider text-primary hover:bg-primary/20 transition-all duration-300 cursor-pointer flex items-center gap-2 rounded col-span-2">
-                      <span className="w-1 h-1 bg-primary rounded-full animate-pulse"></span> RAG Systems & Vector Databases
+                      <span className="w-1 h-1 bg-primary rounded-full animate-pulse"></span> RAG Systems, Vector DBs & Observability
                     </motion.div>
                   </div>
                 </div>
@@ -344,7 +385,7 @@ function App() {
                   <h3 className="text-xl font-bold uppercase tracking-widest group-hover:text-primary transition-colors duration-300">Methodologies</h3>
                 </div>
                 <ul className="space-y-4">
-                  {[ "Retrieval-Augmented Generation", "Feature Engineering & Pipelines", "Vector Search & Embeddings", "Identity & Access Management", "OSINT & Digital Forensics", "Prompt Engineering & LLM Ops" ].map(method => (
+                  {[ "Retrieval-Augmented Generation", "Context Engineering & Prompt Design", "Computer Vision & CNNs", "Feature Engineering & Pipelines", "Vector Search & Embeddings", "Identity & Access Management", "MLOps & Agile ML Development", "OSINT & Digital Forensics", "Observability (Prometheus/Grafana)" ].map(method => (
                     <motion.li key={method} whileHover={{ x: 10,  color: "#fff" }} transition={{ type: "spring", stiffness: 300 }} className="flex items-center gap-3 text-on-surface-variant group cursor-pointer p-2 rounded hover:bg-white/5">
                       <span className="w-1.5 h-1.5 rounded-full bg-primary group-hover:scale-150 group-hover:shadow-[0_0_10px_rgba(0,209,255,1)] transition-all"></span>
                       <span className="text-sm font-medium">{method}</span>
@@ -365,31 +406,65 @@ function App() {
             
             <div className="space-y-12 relative before:absolute before:left-0 md:before:left-1/2 before:top-0 before:bottom-0 before:w-px before:bg-outline-variant/30">
               
-              {/* 4Good.AI — Most Recent */}
+              {/* AtoZ Technologies — Most Recent */}
               <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} className="relative flex flex-col md:flex-row items-center md:justify-between w-full group cursor-default">
                 <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 group-hover:bg-secondary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
                 <div className="w-full md:w-[45%] pl-8 md:pl-0 md:text-right p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
-                  <span className="text-xs font-bold text-primary tracking-widest uppercase block mb-2 group-hover:text-secondary transition-colors">Jun 2026 – Present | Bangalore, On-site</span>
-                  <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">4Good.AI</h3>
-                  <p className="text-secondary font-semibold text-sm mb-4 bg-secondary/10 inline-block px-3 py-1 rounded-full mt-2">Artificial Intelligence Intern</p>
-                  <p className="text-on-surface-variant text-sm leading-relaxed mt-4">Designing and building GitHub Enterprise Cloud architecture — org structure, automation, and access control — for a large academic institution. Working on software infrastructure, Identity and Access Management (IAM).</p>
+                  <span className="text-xs font-bold text-primary tracking-widest uppercase block mb-2 group-hover:text-secondary transition-colors">2026 – Present</span>
+                  <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">AtoZ Technologies</h3>
+                  <p className="text-secondary font-semibold text-sm mb-4 bg-secondary/10 inline-block px-3 py-1 rounded-full mt-2">Co-Founder & Technical Lead</p>
+                  <ul className="text-on-surface-variant text-sm leading-relaxed list-disc list-outside ml-4 space-y-2 mt-4 md:ml-auto md:text-left">
+                    <li>Designed and deployed a production visual-search system for a retail catalog: DINOv3 embeddings over Qdrant vector search, FastAPI backend, Next.js frontend, Supabase auth and Cloudflare R2</li>
+                    <li>Built bounded-concurrency admission control with graceful 503 load shedding; verified stable under 100 concurrent requests</li>
+                    <li>Diagnosed a silent-corruption defect where a config default mismatched the catalog index, collapsing match scores from 1.00 to 0.79 — isolated through A/B measurement</li>
+                  </ul>
                 </div>
                 <div className="w-full md:w-[45%] mt-4 md:mt-0"></div>
               </motion.div>
 
-              {/* GREYWIZ */}
+              {/* 4Good AI */}
               <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} className="relative flex flex-col md:flex-row items-center md:justify-between w-full group cursor-default">
                 <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-secondary border-4 border-background z-10 group-hover:bg-primary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
                 <div className="w-full md:w-[45%]"></div>
                 <div className="w-full md:w-[45%] pl-8 md:pl-10 p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
-                  <span className="text-xs font-bold text-secondary tracking-widest uppercase block mb-2 group-hover:text-primary transition-colors">May 2026 – Jun 2026 | Bangalore, On-site</span>
-                  <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">GREYWIZ</h3>
+                  <span className="text-xs font-bold text-secondary tracking-widest uppercase block mb-2 group-hover:text-primary transition-colors">Jun 2026 – Present | Bangalore, On-site</span>
+                  <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">4Good AI</h3>
                   <p className="text-primary font-semibold text-sm mb-4 bg-primary/10 inline-block px-3 py-1 rounded-full mt-2">AI/ML Intern</p>
                   <ul className="text-on-surface-variant text-sm leading-relaxed list-disc list-outside ml-4 space-y-2 mt-4">
-                    <li>Worked on AutoPhysML — physics-aware feature engineering pipeline mapping IoT sensor data to physical formulae</li>
-                    <li>Built the full RAG system: document chunking, embedding generation, vector storage, semantic retrieval, LLM-based gating & reranking</li>
-                    <li>Designed rich-context embedding strategy improving retrieval precision over naive chunk-based embeddings</li>
-                    <li>Achieved 97.5% correct formula retrieval (195/200) across context-generation, gating, and reranking stages</li>
+                    <li>Architected a GitHub Enterprise org for ~9,200 students across 2 campuses; designed a Label/Oversight permission split that eliminated a team-inheritance access leak, validated at 110-team scale</li>
+                    <li>Designed Prometheus/Grafana observability across 2 production services (7 dashboards, 65 panels); fixed a multiprocess metrics bug hiding 29% of API traffic</li>
+                    <li>Built 4 production n8n workflows for GitHub org onboarding; conducted an authorized penetration test of the alumni portal</li>
+                  </ul>
+                </div>
+              </motion.div>
+
+              {/* Greywiz Technologies */}
+              <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} className="relative flex flex-col md:flex-row items-center md:justify-between w-full group cursor-default">
+                <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 group-hover:bg-secondary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
+                <div className="w-full md:w-[45%] pl-8 md:pl-0 md:text-right p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
+                  <span className="text-xs font-bold text-primary tracking-widest uppercase block mb-2 group-hover:text-secondary transition-colors">May 2026 – Jun 2026 | Bangalore, On-site</span>
+                  <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">Greywiz Technologies</h3>
+                  <p className="text-secondary font-semibold text-sm mb-4 bg-secondary/10 inline-block px-3 py-1 rounded-full mt-2">AI Intern</p>
+                  <ul className="text-on-surface-variant text-sm leading-relaxed list-disc list-outside ml-4 space-y-2 mt-4 md:ml-auto md:text-left">
+                    <li>Built the context-generation module for an industrial IoT pipeline, using LLM-driven prompt engineering to enrich extracted markdown with physics formulae as structured JSON</li>
+                    <li>Built the full RAG subsystem — chunking, metadata extraction, rich-context embeddings, PostgreSQL + pgvector storage, semantic retrieval, LLM gating, and reranking</li>
+                    <li>Validated on a 200-query test set, achieving 195/200 (97.5%) correct formula retrieval through iterative prompt engineering</li>
+                  </ul>
+                </div>
+                <div className="w-full md:w-[45%] mt-4 md:mt-0"></div>
+              </motion.div>
+
+              {/* Naviotech */}
+              <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} className="relative flex flex-col md:flex-row items-center md:justify-between w-full group cursor-default">
+                <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-secondary border-4 border-background z-10 group-hover:bg-primary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
+                <div className="w-full md:w-[45%]"></div>
+                <div className="w-full md:w-[45%] pl-8 md:pl-10 p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
+                  <span className="text-xs font-bold text-secondary tracking-widest uppercase block mb-2 group-hover:text-primary transition-colors">Dec 2025 – Feb 2026 | Remote, Bengaluru</span>
+                  <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">Naviotech Solutions Pvt. Ltd.</h3>
+                  <p className="text-primary font-semibold text-sm mb-4 bg-primary/10 inline-block px-3 py-1 rounded-full mt-2">AI Intern</p>
+                  <ul className="text-on-surface-variant text-sm leading-relaxed list-disc list-outside ml-4 space-y-2 mt-4">
+                    <li>Built a customer churn prediction model using XGBoost on imbalanced tabular data, reducing the overfitting gap from 19% → 7% via hyperparameter tuning, cross-validation, and SMOTE balancing</li>
+                    <li>Achieved 76% recall on the churn class through feature engineering pipelines that improved generalization on unseen data</li>
                   </ul>
                 </div>
               </motion.div>
@@ -406,45 +481,28 @@ function App() {
                 <div className="w-full md:w-[45%] mt-4 md:mt-0"></div>
               </motion.div>
 
-              {/* Naviotech */}
+              {/* HiDevs */}
               <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} className="relative flex flex-col md:flex-row items-center md:justify-between w-full group cursor-default">
                 <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-secondary border-4 border-background z-10 group-hover:bg-primary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
                 <div className="w-full md:w-[45%]"></div>
                 <div className="w-full md:w-[45%] pl-8 md:pl-10 p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
-                  <span className="text-xs font-bold text-secondary tracking-widest uppercase block mb-2 group-hover:text-primary transition-colors">Dec 2025 – Feb 2026 | Remote, Bengaluru</span>
-                  <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">Naviotech Solutions Pvt. Ltd.</h3>
-                  <p className="text-primary font-semibold text-sm mb-4 bg-primary/10 inline-block px-3 py-1 rounded-full mt-2">Artificial Intelligence Intern</p>
-                  <ul className="text-on-surface-variant text-sm leading-relaxed list-disc list-outside ml-4 space-y-2 mt-4">
-                    <li>Built a customer churn prediction model using XGBoost on imbalanced tabular data, improving early risk identification</li>
-                    <li>Reduced overfitting gap from 19% → 7% through hyperparameter tuning, cross-validation, and data balancing techniques</li>
-                    <li>Achieved 76% accuracy and 76% recall on churn class, improving detection of high-risk customers</li>
-                    <li>Implemented feature engineering and model optimization pipelines, improving generalization on unseen data</li>
-                  </ul>
-                </div>
-              </motion.div>
-
-              {/* HiDevs */}
-              <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} className="relative flex flex-col md:flex-row items-center md:justify-between w-full group cursor-default">
-                <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 group-hover:bg-secondary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
-                <div className="w-full md:w-[45%] pl-8 md:pl-0 md:text-right p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
-                  <span className="text-xs font-bold text-primary tracking-widest uppercase block mb-2 group-hover:text-secondary transition-colors">Present</span>
+                  <span className="text-xs font-bold text-secondary tracking-widest uppercase block mb-2 group-hover:text-primary transition-colors">Present</span>
                   <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">HiDevs</h3>
-                  <p className="text-secondary font-semibold text-sm mb-4 bg-secondary/10 inline-block px-3 py-1 rounded-full mt-2">Campus Ambassador</p>
+                  <p className="text-primary font-semibold text-sm mb-4 bg-primary/10 inline-block px-3 py-1 rounded-full mt-2">Campus Ambassador</p>
                   <p className="text-on-surface-variant text-sm leading-relaxed mt-4">Promoted programs and drove student engagement through outreach and community-building initiatives</p>
                 </div>
-                <div className="w-full md:w-[45%] mt-4 md:mt-0"></div>
               </motion.div>
 
               {/* Kannada Koota */}
               <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} className="relative flex flex-col md:flex-row items-center md:justify-between w-full group cursor-default">
-                <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-secondary border-4 border-background z-10 group-hover:bg-primary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
-                <div className="w-full md:w-[45%]"></div>
-                <div className="w-full md:w-[45%] pl-8 md:pl-10 p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
-                  <span className="text-xs font-bold text-secondary tracking-widest uppercase block mb-2 group-hover:text-primary transition-colors">2024-2025</span>
+                <div className="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background z-10 group-hover:bg-secondary group-hover:shadow-[0_0_15px_rgba(0,209,255,0.8)] transition-all duration-300"></div>
+                <div className="w-full md:w-[45%] pl-8 md:pl-0 md:text-right p-4 rounded-xl transition-colors duration-300 group-hover:bg-surface-container">
+                  <span className="text-xs font-bold text-primary tracking-widest uppercase block mb-2 group-hover:text-secondary transition-colors">2024-2025</span>
                   <h3 className="text-xl font-bold text-white group-hover:tracking-wider transition-all duration-300">Kannada Koota</h3>
-                  <p className="text-primary font-semibold text-sm mb-4 bg-primary/10 inline-block px-3 py-1 rounded-full mt-2">Sponsorship Manager</p>
+                  <p className="text-secondary font-semibold text-sm mb-4 bg-secondary/10 inline-block px-3 py-1 rounded-full mt-2">Sponsorship Manager</p>
                   <p className="text-on-surface-variant text-sm leading-relaxed mt-4">Led sponsorship outreach and partnership negotiations with local businesses. Secured collaborations to support events and initiatives.</p>
                 </div>
+                <div className="w-full md:w-[45%] mt-4 md:mt-0"></div>
               </motion.div>
 
             </div>
@@ -460,7 +518,8 @@ function App() {
                 <div className="relative z-10">
                   <span className="text-xs font-bold text-primary tracking-[0.3em] uppercase mb-8 block drop-shadow-md">Alma Mater</span>
                   <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-white mb-4 group-hover:translate-x-3 transition-transform duration-500 ease-out">PES UNIVERSITY</h2>
-                  <p className="text-on-surface-variant text-lg max-w-sm">CSE (AIML) Graduate focusing on Intelligent Systems.</p>
+                  <p className="text-on-surface-variant text-lg max-w-sm">B.Tech, CSE (AI & ML) | 2024–2028 (Expected)</p>
+                  <p className="text-primary text-sm font-semibold mt-2 max-w-sm">MRD Scholar — 4 consecutive semesters, Top 5% of cohort</p>
                 </div>
                 <div className="flex items-end gap-6 relative z-10">
                   <div className="text-6xl font-black text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-primary transition-all duration-700">9.32 <span className="text-2xl text-primary -ml-2">CGPA</span></div>
@@ -471,7 +530,7 @@ function App() {
               <motion.div variants={fadeUp} whileHover={{ scale: 1.02 }} transition={{ type: "spring", stiffness: 400 }} className="md:col-span-2 bg-surface-container-low border border-primary/10 p-8 flex flex-col justify-center rounded-2xl hover:bg-surface-container transition-colors duration-300">
                 <h4 className="text-sm font-bold uppercase tracking-widest text-primary mb-6 drop-shadow-sm">Expert Certifications</h4>
                 <div className="grid grid-cols-2 gap-4">
-                  {[ "IBM RAG / LLM Architect", "BERT-LLM FINE TUNING", "LAUCHED ARTIFICIAL INTELLIGENCE" ].map(cert => (
+                  {[ "IBM RAG / LLM Architect", "BERT & LLM Fine-Tuning", "Advanced Artificial Intelligence" ].map(cert => (
                     <motion.div key={cert} whileHover={{ scale: 1.05, backgroundColor: "rgba(255,255,255,0.05)", borderColor: "rgba(0, 209, 255, 0.4)" }} className="flex items-center gap-3 p-3 bg-surface-container-highest/50 border border-white/5 rounded-lg transition-colors cursor-default">
                       <span className="material-symbols-outlined text-secondary" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
                       <span className="text-[10px] font-bold text-white uppercase tracking-tight leading-tight">{cert}</span>
@@ -492,12 +551,17 @@ function App() {
                   <span className="material-symbols-outlined text-sm animate-pulse">stars</span>
                   <span className="text-[10px] font-bold uppercase tracking-widest">Hackathons</span>
                 </div>
-                <div className="text-xl md:text-2xl font-bold text-white group-hover:underline leading-tight">4× TECH Hackathon Winner</div>
-                <div className="flex items-center gap-2 mt-2">
-                  <span className="material-symbols-outlined text-yellow-400 text-sm">emoji_events</span>
-                  <span className="text-xs text-yellow-400 font-bold">Winner — National Hackathon CIDECODE 2026</span>
+                <div className="text-xl md:text-2xl font-bold text-white group-hover:underline leading-tight">4× Hackathon Winner</div>
+                <div className="flex flex-col gap-1 mt-2">
+                  <div className="flex items-center gap-2">
+                    <span className="material-symbols-outlined text-yellow-400 text-sm">emoji_events</span>
+                    <span className="text-xs text-yellow-400 font-bold">1st Place — CIDECODE 2026 (National)</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="material-symbols-outlined text-yellow-400 text-sm">emoji_events</span>
+                    <span className="text-xs text-yellow-400 font-bold">1st Place — Vichaar Ideathon 2026</span>
+                  </div>
                 </div>
-                <div className="text-xs text-on-surface-variant mt-1 font-medium">(AI &amp; Tech)</div>
               </motion.div>
             </div>
           </motion.div>
